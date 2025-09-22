@@ -1,0 +1,14 @@
+streamlit
+fastapi
+uvicorn[standard]
+sentence-transformers
+faiss-cpu
+rank_bm25
+networkx==2.8.8
+python-multipart
+requests
+openai   # optional; client can use OpenAI if you provide OPENAI_API_KEY
+pydantic
+pytest
+tqdm
+pandas
